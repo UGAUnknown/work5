@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="result"></h1>
+   <h1 id="result1"></h1>
+<h1 id="result2"></h1>
+   <h1 id="result3"></h1>
+<h1 id="result4"></h1>
+<h1 id="result5"></h1>
+    <script>
+var fruits = ["apple","mango","orange","banana"]
+var foods =["rice","bread","tea"]
+document.getElementById("result").innerHTML= fruits
+
+fruits.pop()
+    document.getElementById("result1").innerHTML = fruits
+
+    fruits.push("Pineapple")
+     document.getElementById("result2").innerHTML = fruits
+
+ fruits.shift()
+  document.getElementById("result3").innerHTML = fruits
+  fruits.unshift("Kiwi")
+
+  fruits.splice(2,2, "coconut","blueberry")
+    document.getElementById("result4").innerHTML = fruits
+var merged = fruits.concat(foods)
+    document.getElementById("result5").innerHTML = merged
+    </script>
+
+</body>
+</html>
